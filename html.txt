@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Student Portal - Login</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f2f5; }
+        .login-card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 300px; }
+        input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background-color: #1877f2; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        h2 { text-align: center; color: #1c1e21; }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>School Login</h2>
+        <p style="font-size: 12px; color: #666;">Please enter your credentials to continue.</p>
+        <input type="text" id="user" placeholder="Email or Username">
+        <input type="password" id="pass" placeholder="Password">
+        <button onclick="simulateHack()">Login</button>
+    </div>
+
+    <script>
+        function simulateHack() {
+            const user = document.getElementById('user').value;
+            if(user === "") {
+                alert("Please enter details!");
+            } else {
+                // This is where the 'magic' happens. 
+                // We redirect them to the warning page.
+                window.location.href = "warning.html";
+            }
+        }
+    </script>
+</body>
+</html>

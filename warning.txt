@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SECURITY ALERT!</title>
+    <style>
+        body { background-color: #900; color: white; font-family: sans-serif; text-align: center; padding: 50px; }
+        .box { background: white; color: black; padding: 20px; border-radius: 15px; display: inline-block; max-width: 600px; }
+        li { text-align: left; margin: 10px 0; }
+        .tip { font-weight: bold; color: #d00; }
+    </style>
+</head>
+<body>
+    <h1>⚠️ YOU JUST GOT "PHISHED"!</h1>
+    <div class="box">
+        <h3>How did this happen?</h3>
+        <p>If this were a real hacker's site, your password would now be in their hands.</p>
+        <hr>
+        <h4>How to spot a fake site next time:</h4>
+        <ul>
+            <li><span class="tip">Check the URL:</span> Real sites use <code>.com</code> or <code>.edu</code>. Fake ones often have weird characters or typos.</li>
+            <li><span class="tip">The "Urgency" Trick:</span> Hackers try to make you panic so you act without thinking.</li>
+            <li><span class="tip">Look for HTTPS:</span> Always look for the padlock icon in the browser bar.</li>
+        </ul>
+        <button onclick="window.location.href='index.html'" style="padding:10px; cursor:pointer;">Try Again</button>
+    </div>
+</body>
+</html>
